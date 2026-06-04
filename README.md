@@ -32,12 +32,8 @@ Data sources for each case study are documented in the accompanying paper.
     `-- 1Dinput_squared/   # small illustrative example
 ```
 
-## Solver configuration
+## Usage notes
 
-- Branch-and-bound scripts allow selection between `HiGHS` and `Gurobi` solvers via the `SOLVER` variable. Set `SOLVER[] = :highs` for open-source HiGHS or `SOLVER[] = :gurobi` for Gurobi. 
-- Parallel branch-and-bound runs use Julia `Distributed` workers, with each worker requiring its own `Gurobi.Env` when using `Gurobi`.
+- **Stored artefacts.** JSON files (`*.json`) contain pre-trained network parameters (weights and biases) for NN surrogates. Serialised JuMP models (`*.jls`) contain pre-built root branch-and-bound models for each case study.
 
-## Stored artefacts
-
-- JSON files (`*.json`) contain pre-trained network parameters (weights and biases) for NN surrogates.
-- Serialised JuMP models (`*.jls`) contain pre-built root branch-and-bound models for each case study.
+- **Solver configuration.** The computational experiments reported in the paper were conducted using either Gurobi (commercial) or HiGHS (open source). Parallel branch-and-bound runs use Julia `Distributed` workers. When using Gurobi, each worker requires its own `Gurobi.Env`.
