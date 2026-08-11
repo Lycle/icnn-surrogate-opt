@@ -1,7 +1,7 @@
 # ICNNs as surrogates in mathematical optimisation
 
 This repository contains the data and Julia code accompanying the paper
-**"Input convex neural networks as surrogates in mathematical optimisation"**. It includes:
+**"Input convex neural networks as surrogates in mathematical optimisation"** (https://doi.org/10.48550/arXiv.2608.09707). It includes:
 
 - utilities for training and loading input convex neural networks (ICNNs) with ReLU activations;
 - a mixed-integer programming (MIP) reformulation for trained ICNNs;
