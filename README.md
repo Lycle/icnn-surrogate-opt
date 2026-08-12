@@ -6,8 +6,7 @@ This repository contains the data and Julia code accompanying the paper
 - utilities for training and loading input convex neural networks (ICNNs) with ReLU activations;
 - a mixed-integer programming (MIP) reformulation for trained ICNNs;
 - a linear programming (LP) based epigraph embedding for ICNNs through [`Gogeta.jl`](https://github.com/gamma-opt/Gogeta.jl);
-- a specialised branch-and-bound method that exploits concave-envelope 
-  relaxations of the ICNNs;
+- a specialised branch-and-bound method based on the strongest continuous relaxation of the ICNN formulation, namely, the convex hull of the ICNN's graph;
 - three case studies: humanitarian food aid, oil well routing, and wine blending.
 
 Data sources for each case study are documented in the accompanying paper.
